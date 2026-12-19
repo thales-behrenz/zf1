@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 13 / 2215 Files (**0.59 %**)
+- **Fully integrated (`[x]`):** 14 / 2215 Files (**0.63 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -46,13 +46,13 @@
 | [ ] | `Application/Resource/Useragent.php` | `Zend_Application_Resource_Useragent` | `zend/application/resource/useragent.c` |
 | [ ] | `Application/Resource/View.php` | `Zend_Application_Resource_View` | `zend/application/resource/view.c` |
 
-## Auth (4/16)
+## Auth (5/16)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
 | [ ] | `Auth/Adapter/DbTable.php` | `Zend_Auth_Adapter_DbTable` | `zend/auth/adapter/dbtable.c` |
 | [ ] | `Auth/Adapter/Digest.php` | `Zend_Auth_Adapter_Digest` | `zend/auth/adapter/digest.c` |
-| [ ] | `Auth/Adapter/Exception.php` | `Zend_Auth_Adapter_Exception` | `zend/auth/adapter/exception.c` |
+| [x] | `Auth/Adapter/Exception.php` | `Zend_Auth_Adapter_Exception` | `zend/auth/adapter/exception.c` |
 | [ ] | `Auth/Adapter/Http.php` | `Zend_Auth_Adapter_Http` | `zend/auth/adapter/http.c` |
 | [ ] | `Auth/Adapter/Http/Resolver/Exception.php` | `Zend_Auth_Adapter_Http_Resolver_Exception` | `zend/auth/adapter/http/resolver/exception.c` |
 | [ ] | `Auth/Adapter/Http/Resolver/File.php` | `Zend_Auth_Adapter_Http_Resolver_File` | `zend/auth/adapter/http/resolver/file.c` |
