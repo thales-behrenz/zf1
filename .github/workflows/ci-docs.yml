@@ -53,10 +53,10 @@ jobs:
           TEST_PHP_JUNIT: junit.xml
         run: |
           set -o pipefail
-          if make test TEST_PHP_ARGS="-q -j4" | tee test_output.txt; then
-            echo "TEST_EXIT_CODE=0" >> "\$GITHUB_ENV"
+          if make test TEST_PHP_ARGS="-q -j4 --show-diff" | tee test_output.txt; then
+            echo "TEST_EXIT_CODE=0" >> "$GITHUB_ENV"
           else
-            echo "TEST_EXIT_CODE=1" >> "\$GITHUB_ENV"
+            echo "TEST_EXIT_CODE=1" >> "$GITHUB_ENV"
           fi
 
       - name: Test-Ergebnisse nativ in GitHub anzeigen (JUnit)
