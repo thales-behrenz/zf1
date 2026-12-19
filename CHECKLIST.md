@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 17 / 2215 Files (**0.77 %**)
+- **Fully integrated (`[x]`):** 18 / 2215 Files (**0.81 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -234,7 +234,7 @@
 | [ ] | `Console/Getopt.php` | `Zend_Console_Getopt` | `zend/console/getopt.c` |
 | [ ] | `Console/Getopt/Exception.php` | `Zend_Console_Getopt_Exception` | `zend/console/getopt/exception.c` |
 
-## Controller (2/52)
+## Controller (3/52)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
@@ -257,7 +257,7 @@
 | [ ] | `Controller/Action/HelperBroker/PriorityStack.php` | `Zend_Controller_Action_HelperBroker_PriorityStack` | `zend/controller/action/helperbroker/prioritystack.c` |
 | [ ] | `Controller/Action/Interface.php` | `Zend_Controller_Action_Interface` | `zend/controller/action/interface.c` |
 | [ ] | `Controller/Dispatcher/Abstract.php` | `Zend_Controller_Dispatcher_Abstract` | `zend/controller/dispatcher/abstract.c` |
-| [ ] | `Controller/Dispatcher/Exception.php` | `Zend_Controller_Dispatcher_Exception` | `zend/controller/dispatcher/exception.c` |
+| [x] | `Controller/Dispatcher/Exception.php` | `Zend_Controller_Dispatcher_Exception` | `zend/controller/dispatcher/exception.c` |
 | [ ] | `Controller/Dispatcher/Interface.php` | `Zend_Controller_Dispatcher_Interface` | `zend/controller/dispatcher/interface.c` |
 | [ ] | `Controller/Dispatcher/Standard.php` | `Zend_Controller_Dispatcher_Standard` | `zend/controller/dispatcher/standard.c` |
 | [x] | `Controller/Exception.php` | `Zend_Controller_Exception` | `zend/controller/exception.c` |
