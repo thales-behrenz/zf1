@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 14 / 2215 Files (**0.63 %**)
+- **Fully integrated (`[x]`):** 15 / 2215 Files (**0.68 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -210,11 +210,11 @@
 | [ ] | `CodeGenerator/Php/Property.php` | `Zend_CodeGenerator_Php_Property` | `zend/codegenerator/php/property.c` |
 | [ ] | `CodeGenerator/Php/Property/DefaultValue.php` | `Zend_CodeGenerator_Php_Property_DefaultValue` | `zend/codegenerator/php/property/defaultvalue.c` |
 
-## Config (0/12)
+## Config (1/12)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
-| [ ] | `Config/Exception.php` | `Zend_Config_Exception` | `zend/config/exception.c` |
+| [x] | `Config/Exception.php` | `Zend_Config_Exception` | `zend/config/exception.c` |
 | [ ] | `Config/Ini.php` | `Zend_Config_Ini` | `zend/config/ini.c` |
 | [ ] | `Config/Json.php` | `Zend_Config_Json` | `zend/config/json.c` |
 | [ ] | `Config/Writer.php` | `Zend_Config_Writer` | `zend/config/writer.c` |
