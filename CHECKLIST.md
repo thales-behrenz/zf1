@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 18 / 2215 Files (**0.81 %**)
+- **Fully integrated (`[x]`):** 19 / 2215 Files (**0.86 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -234,7 +234,7 @@
 | [ ] | `Console/Getopt.php` | `Zend_Console_Getopt` | `zend/console/getopt.c` |
 | [ ] | `Console/Getopt/Exception.php` | `Zend_Console_Getopt_Exception` | `zend/console/getopt/exception.c` |
 
-## Controller (3/52)
+## Controller (4/52)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
@@ -269,7 +269,7 @@
 | [ ] | `Controller/Plugin/PutHandler.php` | `Zend_Controller_Plugin_PutHandler` | `zend/controller/plugin/puthandler.c` |
 | [ ] | `Controller/Request/Abstract.php` | `Zend_Controller_Request_Abstract` | `zend/controller/request/abstract.c` |
 | [ ] | `Controller/Request/Apache404.php` | `Zend_Controller_Request_Apache404` | `zend/controller/request/apache404.c` |
-| [ ] | `Controller/Request/Exception.php` | `Zend_Controller_Request_Exception` | `zend/controller/request/exception.c` |
+| [x] | `Controller/Request/Exception.php` | `Zend_Controller_Request_Exception` | `zend/controller/request/exception.c` |
 | [ ] | `Controller/Request/Http.php` | `Zend_Controller_Request_Http` | `zend/controller/request/http.c` |
 | [ ] | `Controller/Request/HttpTestCase.php` | `Zend_Controller_Request_HttpTestCase` | `zend/controller/request/httptestcase.c` |
 | [ ] | `Controller/Request/Simple.php` | `Zend_Controller_Request_Simple` | `zend/controller/request/simple.c` |
