@@ -8,4 +8,4 @@ class BrokenAdapter implements \Zend\Auth\Adapter\InterfaceAdapter {
 }
 ?>
 --EXPECTF--
-Fatal error: Class BrokenAdapter contains 1 abstract method and must therefore be declared abstract or implement the remaining methods (Zend\Auth\Adapter\InterfaceAdapter::authenticate) in %s on line %d
+Fatal error: Class BrokenAdapter contains 1 abstract method and must therefore be declared abstract or implement the remaining method%S (Zend\Auth\Adapter\InterfaceAdapter::authenticate) in %s on line %d
