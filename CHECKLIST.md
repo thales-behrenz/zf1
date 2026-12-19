@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 16 / 2215 Files (**0.72 %**)
+- **Fully integrated (`[x]`):** 17 / 2215 Files (**0.77 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -234,12 +234,12 @@
 | [ ] | `Console/Getopt.php` | `Zend_Console_Getopt` | `zend/console/getopt.c` |
 | [ ] | `Console/Getopt/Exception.php` | `Zend_Console_Getopt_Exception` | `zend/console/getopt/exception.c` |
 
-## Controller (1/52)
+## Controller (2/52)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
 | [ ] | `Controller/Action.php` | `Zend_Controller_Action` | `zend/controller/action.c` |
-| [ ] | `Controller/Action/Exception.php` | `Zend_Controller_Action_Exception` | `zend/controller/action/exception.c` |
+| [x] | `Controller/Action/Exception.php` | `Zend_Controller_Action_Exception` | `zend/controller/action/exception.c` |
 | [ ] | `Controller/Action/Helper/Abstract.php` | `Zend_Controller_Action_Helper_Abstract` | `zend/controller/action/helper/abstract.c` |
 | [ ] | `Controller/Action/Helper/ActionStack.php` | `Zend_Controller_Action_Helper_ActionStack` | `zend/controller/action/helper/actionstack.c` |
 | [ ] | `Controller/Action/Helper/AjaxContext.php` | `Zend_Controller_Action_Helper_AjaxContext` | `zend/controller/action/helper/ajaxcontext.c` |
