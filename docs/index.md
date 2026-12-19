@@ -1,9 +1,4 @@
-# Meine PHP-Extension
-
-Willkommen in der automatischen Dokumentation und Test-Übersicht.
-
-## Schnellzugriff
-Nutze die Navigation auf der linken Seite oder die folgenden Direktlinks:
+# ZF1 PHP-Extension
 
 * **[Test-Ergebnisse](tests.md):** Live-Status (`PASS` / `FAIL`) und Logs der PHP-Tests.
 * **[Code Coverage](coverage/index.html):** Zeilen- und Funktionsabdeckung des C-Codes.
