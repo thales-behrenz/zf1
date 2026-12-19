@@ -23,6 +23,7 @@ ZEND_MODULE_STARTUP_D(Zend_Application_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Application_Resource_Exception);
 ZEND_MODULE_STARTUP_D(Zend_CodeGenerator_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Config_Exception);
+ZEND_MODULE_STARTUP_D(Zend_Controller_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Filter_Interface);
 ZEND_MODULE_STARTUP_D(Zend_Session_Validator_Interface);
 
@@ -52,6 +53,7 @@ PHP_MINIT_FUNCTION(zf1)
 
 	ZEND_MODULE_STARTUP_N(Zend_CodeGenerator_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Config_Exception)(INIT_FUNC_ARGS_PASSTHRU);
+	ZEND_MODULE_STARTUP_N(Zend_Controller_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Filter_Interface)(INIT_FUNC_ARGS_PASSTHRU);
 
 	ZEND_MODULE_STARTUP_N(Zend_Session_Validator_Interface)(INIT_FUNC_ARGS_PASSTHRU);

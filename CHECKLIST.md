@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 15 / 2215 Files (**0.68 %**)
+- **Fully integrated (`[x]`):** 16 / 2215 Files (**0.72 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -234,7 +234,7 @@
 | [ ] | `Console/Getopt.php` | `Zend_Console_Getopt` | `zend/console/getopt.c` |
 | [ ] | `Console/Getopt/Exception.php` | `Zend_Console_Getopt_Exception` | `zend/console/getopt/exception.c` |
 
-## Controller (0/52)
+## Controller (1/52)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
@@ -260,7 +260,7 @@
 | [ ] | `Controller/Dispatcher/Exception.php` | `Zend_Controller_Dispatcher_Exception` | `zend/controller/dispatcher/exception.c` |
 | [ ] | `Controller/Dispatcher/Interface.php` | `Zend_Controller_Dispatcher_Interface` | `zend/controller/dispatcher/interface.c` |
 | [ ] | `Controller/Dispatcher/Standard.php` | `Zend_Controller_Dispatcher_Standard` | `zend/controller/dispatcher/standard.c` |
-| [ ] | `Controller/Exception.php` | `Zend_Controller_Exception` | `zend/controller/exception.c` |
+| [x] | `Controller/Exception.php` | `Zend_Controller_Exception` | `zend/controller/exception.c` |
 | [ ] | `Controller/Front.php` | `Zend_Controller_Front` | `zend/controller/front.c` |
 | [ ] | `Controller/Plugin/Abstract.php` | `Zend_Controller_Plugin_Abstract` | `zend/controller/plugin/abstract.c` |
 | [ ] | `Controller/Plugin/ActionStack.php` | `Zend_Controller_Plugin_ActionStack` | `zend/controller/plugin/actionstack.c` |
