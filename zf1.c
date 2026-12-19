@@ -29,6 +29,7 @@ ZEND_MODULE_STARTUP_D(Zend_Controller_Dispatcher_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Controller_Request_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Controller_Response_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Controller_Router_Exception);
+ZEND_MODULE_STARTUP_D(Zend_Currency_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Filter_Interface);
 ZEND_MODULE_STARTUP_D(Zend_Session_Validator_Interface);
 
@@ -64,6 +65,8 @@ PHP_MINIT_FUNCTION(zf1)
 	ZEND_MODULE_STARTUP_N(Zend_Controller_Request_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Controller_Response_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Controller_Router_Exception)(INIT_FUNC_ARGS_PASSTHRU);
+
+	ZEND_MODULE_STARTUP_N(Zend_Currency_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 
 	ZEND_MODULE_STARTUP_N(Zend_Filter_Interface)(INIT_FUNC_ARGS_PASSTHRU);
 

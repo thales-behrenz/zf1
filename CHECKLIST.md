@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 21 / 2215 Files (**0.95 %**)
+- **Fully integrated (`[x]`):** 22 / 2215 Files (**0.99 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -361,12 +361,12 @@
 | [ ] | `Crypt/Rsa/Key/Private.php` | `Zend_Crypt_Rsa_Key_Private` | `zend/crypt/rsa/key/private.c` |
 | [ ] | `Crypt/Rsa/Key/Public.php` | `Zend_Crypt_Rsa_Key_Public` | `zend/crypt/rsa/key/public.c` |
 
-## Currency (0/2)
+## Currency (1/2)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
 | [ ] | `Currency/CurrencyInterface.php` | `Zend_Currency_CurrencyInterface` | `zend/currency/currencyinterface.c` |
-| [ ] | `Currency/Exception.php` | `Zend_Currency_Exception` | `zend/currency/exception.c` |
+| [x] | `Currency/Exception.php` | `Zend_Currency_Exception` | `zend/currency/exception.c` |
 
 ## Date (0/3)
 
