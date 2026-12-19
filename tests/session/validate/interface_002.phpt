@@ -9,4 +9,4 @@ class BrokenSessionValidator implements \Zend\Session\Validator\InterfaceValidat
 }
 ?>
 --EXPECTF--
-Fatal error: Class BrokenSessionValidator contains 1 abstract method and must therefore be declared abstract or implement the remaining methods (Zend\Session\Validator\InterfaceValidator::validate) in %s on line %d
+Fatal error: Class BrokenSessionValidator contains 1 abstract method and must therefore be declared abstract or implement the remaining method%s (Zend\Session\Validator\InterfaceValidator::validate) in %s on line %d
