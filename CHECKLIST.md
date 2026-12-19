@@ -1,6 +1,6 @@
 # Zend Framework 1 – C-Extension Progress
 
-- **Fully integrated (`[x]`):** 12 / 2215 Files (**0.54 %**)
+- **Fully integrated (`[x]`):** 13 / 2215 Files (**0.59 %**)
 ## Acl (4/8)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
@@ -46,7 +46,7 @@
 | [ ] | `Application/Resource/Useragent.php` | `Zend_Application_Resource_Useragent` | `zend/application/resource/useragent.c` |
 | [ ] | `Application/Resource/View.php` | `Zend_Application_Resource_View` | `zend/application/resource/view.c` |
 
-## Auth (3/16)
+## Auth (4/16)
 
 | Status | PHP-File (`library/Zend/...`) | ZF1 Symbol (`ZEND_MODULE_STARTUP_N`) | C-File |
 | :--- | :--- | :--- | :--- |
@@ -62,7 +62,7 @@
 | [ ] | `Auth/Adapter/OpenId.php` | `Zend_Auth_Adapter_OpenId` | `zend/auth/adapter/openid.c` |
 | [x] | `Auth/Exception.php` | `Zend_Auth_Exception` | `zend/auth/exception.c` |
 | [ ] | `Auth/Result.php` | `Zend_Auth_Result` | `zend/auth/result.c` |
-| [ ] | `Auth/Storage/Exception.php` | `Zend_Auth_Storage_Exception` | `zend/auth/storage/exception.c` |
+| [x] | `Auth/Storage/Exception.php` | `Zend_Auth_Storage_Exception` | `zend/auth/storage/exception.c` |
 | [x] | `Auth/Storage/Interface.php` | `Zend_Auth_Storage_Interface` | `zend/auth/storage/interface.c` |
 | [ ] | `Auth/Storage/NonPersistent.php` | `Zend_Auth_Storage_NonPersistent` | `zend/auth/storage/nonpersistent.c` |
 | [ ] | `Auth/Storage/Session.php` | `Zend_Auth_Storage_Session` | `zend/auth/storage/session.c` |

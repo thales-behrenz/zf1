@@ -16,6 +16,7 @@ ZEND_MODULE_STARTUP_D(Zend_Acl_Resource_Interface);
 ZEND_MODULE_STARTUP_D(Zend_Acl_Role_Interface);
 ZEND_MODULE_STARTUP_D(Zend_Auth_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Auth_Storage_Interface);
+ZEND_MODULE_STARTUP_D(Zend_Auth_Storage_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Auth_Adapter_Interface);
 ZEND_MODULE_STARTUP_D(Zend_Application_Exception);
 ZEND_MODULE_STARTUP_D(Zend_Application_Resource_Exception);
@@ -38,6 +39,7 @@ PHP_MINIT_FUNCTION(zf1)
 	ZEND_MODULE_STARTUP_N(Zend_Acl_Role_Interface)(INIT_FUNC_ARGS_PASSTHRU);
 
 	ZEND_MODULE_STARTUP_N(Zend_Auth_Exception)(INIT_FUNC_ARGS_PASSTHRU);
+	ZEND_MODULE_STARTUP_N(Zend_Auth_Storage_Exception)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Auth_Storage_Interface)(INIT_FUNC_ARGS_PASSTHRU);
 	ZEND_MODULE_STARTUP_N(Zend_Auth_Adapter_Interface)(INIT_FUNC_ARGS_PASSTHRU);
 
